@@ -1,0 +1,9 @@
+[project]
+name = "comfyui-h3-single-frame-designer"
+version = "0.1.0"
+description = "Editable single-frame prompt/dimension helper for short MiniMax H3 ComfyUI workflows"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.urls]
+Repository = "https://github.com/YOUR-USERNAME/ComfyUI-H3-SingleFrameDesigner"
